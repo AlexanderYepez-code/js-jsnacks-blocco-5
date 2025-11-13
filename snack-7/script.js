@@ -18,6 +18,11 @@ const students = [
     class: '5B'
   },
 ];
+// const person = students.find((people) => {
+//   return people.id ===2
+// });
+const person = students.find(people => people.id===3);
 
+console.log(person)
 // Recupera i dati dello studente con id 2
 // Risultato: { id: 2, name: 'Mario Banfi', age: 34, class: '4A' }

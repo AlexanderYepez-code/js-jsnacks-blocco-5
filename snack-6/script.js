@@ -11,4 +11,16 @@ const zucchine = [
   { type: 'Calabrese', weight: 14, length: 4 },
 ];
 
+
+const zucchineS = zucchine.filter((zucchina => zucchina.length <= 15))
+console.log(zucchineS)
+const zucchineXl = zucchine.filter((zucchina => zucchina.length > 15))
+console.log(zucchineS)
+
+
+
+
+
+
+
 // A partire dall'array fornito, crea due array. Uno con le zucchine più lunghe di almeno 15cm. L'altro con le restanti.

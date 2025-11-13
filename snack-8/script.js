@@ -18,6 +18,8 @@ const students = [
     class: '5B'
   },
 ];
+const person = students.find(people => people.id===1);
 
+console.log(person.class)
 // Recupera la classe dello studente 'Marco Lanci'
 // Risultato: '3C'
